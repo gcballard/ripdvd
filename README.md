@@ -47,7 +47,7 @@ rip.py --output ~/MyRips
 rip.py --min-duration 900
 
 # Rip from second drive with verbose output
-rip.py --drive 1 --debug
+d --debug
 
 # Rip from two drives at once (one instance per drive)
 rip.py --drive 0 --output ~/Videos/rips &
